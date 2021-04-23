@@ -40,7 +40,7 @@ _**Solution:->**_ In this task, we have taken spam dataset and done the same tas
 ![](https://github.com/Sree261eee/ML5/blob/main/screenshot/7.JPG)
 
 
-Here I have attached video link : 
+Here I have attached video link : https://youtu.be/GUnpqyzcAq4
 
 
 
